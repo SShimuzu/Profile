@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import "./Nav.css"
 
 function Nav() {
@@ -6,9 +7,9 @@ function Nav() {
             <div className="navLinks">
                 <h1>Personal Information</h1>
                 <div>
-                    <a href="/">Home</a>
-                    <a href="/MyProjects">My Projects</a>
-                    <a href="/Chat">Chat with me</a>
+                    <Link to="/">Home</Link>
+                    <Link to="/MyProjects">My Projects</Link>
+                    <Link to="/Chat">Chat with me</Link>
                 </div>
             </div>
         </>
