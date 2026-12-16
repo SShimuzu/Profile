@@ -1,0 +1,35 @@
+.smallinfo {
+  display: flex;
+  justify-self: center;
+  width: 1100px;
+  min-width: 500px;
+  margin-top: 100px;
+}
+
+.smallinfo .info {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1000px;
+  padding-left: 50px;
+  text-shadow: 0 0 30px white;
+}
+
+.smallinfo h1 {
+  font-weight: 900;
+  font-size: 80px;
+  margin-bottom: 20px;
+  font-style: expanded;
+}
+
+.smallinfo p{
+  font-weight: 900;
+  padding-right: 80px;
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.smallinfo img{
+  border-radius: 100px;
+  box-shadow: 0 0 50px white;
+}

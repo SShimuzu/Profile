@@ -1,0 +1,15 @@
+
+body {
+  background-color: #180000;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding-block: 20px;
+
+  font-family: "Archivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 200;
+}

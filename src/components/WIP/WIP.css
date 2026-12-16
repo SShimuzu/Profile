@@ -1,0 +1,25 @@
+.WIP {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 150px;
+    width: 800px;
+    color: rgba(255, 0, 0, 0.29);
+    justify-self: center;
+    justify-content: center;
+}
+
+.WIP h1,
+.WIP p{
+    margin-block: 0px;
+    font-size: 30px;
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.29);
+}
+
+.WIP h1 {
+    font-weight: 900;
+    font-size: 105px;
+}
+
+
+
+
