@@ -2,9 +2,10 @@
 body {
   background-color: #180000;
   color: white;
-  display: flex;
+  display: flexbox;
   justify-content: center;
   padding-block: 20px;
+  padding-inline: 5%;
 
   font-family: "Archivo", sans-serif;
   font-optical-sizing: auto;
@@ -12,4 +13,10 @@ body {
   font-style: normal;
   font-variation-settings:
     "wdth" 200;
+
+  user-select: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
 }

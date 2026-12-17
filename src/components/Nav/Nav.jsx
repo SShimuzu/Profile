@@ -5,8 +5,8 @@ function Nav() {
     return (
         <>
             <div className="navLinks">
-                <h1>Personal Information</h1>
-                <div>
+                <h1>PROFILE</h1>
+                <div className='links'>
                     <Link to="/">Home</Link>
                     <Link to="/MyProjects">My Projects</Link>
                     <Link to="/Chat">Chat with me</Link>
