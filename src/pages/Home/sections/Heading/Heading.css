@@ -15,6 +15,7 @@
 .banner video {
   width: 100%;
   object-fit: cover;
+  object-position: bottom;
   -webkit-user-drag: none;
 
   -webkit-mask-image: linear-gradient(

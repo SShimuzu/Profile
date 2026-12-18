@@ -1,7 +1,7 @@
 import './Heading.css'
 import profilePic from "../../../../assets/profilePic.jpg"
-import profileFrame from "../../../../assets/profileframe1.gif"
-import bannerFile from "../../../../assets/banner.mp4"
+import profileFrame from "../../../../assets/profileframe2.gif"
+import bannerFile from "../../../../assets/banner1.mp4"
 
 function Heading() {
     const smallInfo = {
