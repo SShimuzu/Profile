@@ -1,5 +1,6 @@
 import './Heading.css'
-import profilePic from "../../../../assets/profilePic.png"
+import profilePic from "../../../../assets/profilePic.jpg"
+import profileFrame from "../../../../assets/profileframe1.gif"
 import bannerFile from "../../../../assets/banner.mp4"
 
 function Heading() {
@@ -12,10 +13,13 @@ function Heading() {
     return (
     <>
     <div className='banner'>
-       <video src={bannerFile} autoPlay loop muted playsInline></video>
+       <video src={bannerFile} autoPlay loop muted playsInline disablePictureInPicture></video>
     </div>
     <div className="heading">
-        <img src={profilePic} alt="Profile Picture" />
+        <div className='profilePic'>
+            <img src={profilePic} className='pic'/>
+            <img src={profileFrame} className='profileFrame'/>
+        </div>
         <div className="info">
             <h1>Hello,<br />I'm {smallInfo["username"]}</h1>
             <p>Short Name:<br />{smallInfo["shortname"]}</p>

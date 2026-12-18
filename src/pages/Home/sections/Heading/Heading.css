@@ -5,6 +5,8 @@
   position: absolute;
   z-index: -1;
   top: 0;
+  left: 0;
+  right: 0;
   display: flex;
   overflow: hidden;
   justify-content: center;
@@ -46,17 +48,35 @@
   background-color: transparent;
 }
 
-.heading img {
-  bottom: 200px;
-  left: 50px;
-  position: absolute;
-  width: 25%;
-  min-width: 200px;
-  max-width: 500px;
-  height: auto;
-  border-radius: 50px;
-  box-shadow: 0 0 50px white;
+.profileFrame{
+  width: 200%;
 }
+.pic {
+  width: 98%;
+  border-radius: 10px;
+}
+
+.profilePic {
+  bottom: 50px;
+  position: relative;
+  width: 300px;
+  height: 200px;
+  border-radius: 50px;
+  box-shadow: 0 0 100px white;
+  background-color: grey;
+  overflow: visible;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  place-items: center;
+}
+
+.profilePic img {
+  position: absolute;
+  height: auto;
+}
+
 
 .info {
   position: absolute;

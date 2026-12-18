@@ -1,0 +1,39 @@
+.nf {
+    display: flex;
+    color: white;
+    justify-self: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 500px;
+    color: rgba(255, 0, 0, 0.29);
+}
+
+.nf h1,
+.nf p{
+    text-shadow: 0 0 20px rgba(255, 0, 0, 0.29);
+}
+
+.nf h1 {
+    font-size: 15rem;
+    margin-block: 100px -50px;
+}
+
+.nf button{
+    background-color: brown;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.29);
+    font-weight: 900;
+    font-size: 1rem;
+    transition: 0.5s ease-in-out;
+}
+
+.nf button:hover {
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.564);
+    background-color: rgb(182, 36, 36);
+    margin: -5px;
+    font-size: 1.2rem;
+    transition: 0.5s ease-in-out;
+}
