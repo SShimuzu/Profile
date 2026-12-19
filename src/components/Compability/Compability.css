@@ -1,0 +1,22 @@
+.block {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 5;
+    background-color: #180000;
+    color: rgba(255, 0, 0, 0.29);
+}
+
+.block h1{
+
+}
+
+@media (max-width: 568px) {
+    .block {
+        display: none;
+    }
+}
+

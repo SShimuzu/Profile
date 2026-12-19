@@ -3,13 +3,7 @@ import profilePic from "../../../../assets/profilePic.jpg"
 import profileFrame from "../../../../assets/profileframe2.gif"
 import bannerFile from "../../../../assets/banner1.mp4"
 
-function Heading() {
-    const smallInfo = {
-        "username":"SShimuzu",
-        "shortname":"Sim!",
-        "birthdate": ["March", 19, 2008]
-      }
-
+function Heading({ username, shortname, birthdate }) {
     return (
     <>
     <div className='banner'>
@@ -19,12 +13,13 @@ function Heading() {
         <div className='profilePic'>
             <img src={profilePic} className='pic'/>
             <img src={profileFrame} className='profileFrame'/>
+            <div className='gblock'/>
         </div>
         <div className="info">
-            <h1>Hello,<br />I'm {smallInfo["username"]}</h1>
-            <p>Short Name:<br />{smallInfo["shortname"]}</p>
+            <h1>Hello,<br />I'm {username}</h1>
+            <p>Short Name:<br />{shortname}</p>
             <p>Birthdate:<br />
-            {smallInfo["birthdate"][0]} {smallInfo["birthdate"][1]}, {smallInfo["birthdate"][2]}
+            {birthdate[0]} {birthdate[1]}, {birthdate[2]}
             </p>
         </div>
     </div>

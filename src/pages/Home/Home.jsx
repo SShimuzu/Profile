@@ -8,7 +8,8 @@ export function Home() {
     
     return (
         <>  
-            <Heading  />
+            {<Heading/> ? " ": ""}
+            <Heading username="SShimuzu" shortname="Sim!" birthdate={["March", 19, 2008]}/>
             <WIP/>
         </>
     )

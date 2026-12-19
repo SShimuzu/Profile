@@ -36,7 +36,8 @@
 
 .heading {
   display: flex;
-  flex-wrap: wrap;
+  grid-template-areas: 
+  "";
   background-color: black;
   border-radius: 50px;
   position: relative;
@@ -47,6 +48,7 @@
   margin-block: 200px;
 
   background-color: transparent;
+  
 }
 
 .profileFrame{
@@ -57,13 +59,17 @@
   border-radius: 10px;
 }
 
+.profilePic .gblock {
+  position: absolute;
+  z-index: 1;
+  height: 600px;
+  width: 200%;
+}
+
 .profilePic {
-  bottom: 50px;
   position: relative;
   width: 300px;
   height: 200px;
-  border-radius: 50px;
-  box-shadow: 0 0 100px white;
   background-color: grey;
   overflow: visible;
 
@@ -80,9 +86,7 @@
 
 
 .info {
-  position: absolute;
-  left: 28%;
-  bottom: 160px;
+  position: relative;
   display: flex;
   width: 500px;
   height: auto;
@@ -95,7 +99,7 @@
 .info h1 {
   font-weight: 900;
   font-size: 3rem;
-  margin-bottom: 20px;
+  margin-bottom: -100px;
   font-stretch: 150%;
 }
 
