@@ -17,8 +17,8 @@ function Heading({ username, shortname, birthdate }) {
         </div>
         <div className="info">
             <h1>Hello,<br />I'm {username}</h1>
-            <p>Short Name:<br />{shortname}</p>
-            <p>Birthdate:<br />
+            <p className="p1">Short Name:<br />{shortname}</p>
+            <p className="p2">Birthdate:<br />
             {birthdate[0]} {birthdate[1]}, {birthdate[2]}
             </p>
         </div>

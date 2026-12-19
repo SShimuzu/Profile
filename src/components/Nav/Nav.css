@@ -33,3 +33,10 @@
     font-weight: 900;
     text-shadow: 0 0 30px white;;
 }
+
+
+@media (max-width: 768px) {
+    .navLinks a {
+        display: none;
+    }
+}
