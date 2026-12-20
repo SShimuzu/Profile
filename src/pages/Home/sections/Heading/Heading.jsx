@@ -1,6 +1,6 @@
 import './Heading.css'
 import profilePic from "../../../../assets/profilePic.jpg"
-import profileFrame from "../../../../assets/profileframe2.gif"
+import profileFrame from "../../../../assets/profileframe3.gif"
 import bannerFile from "../../../../assets/banner1.mp4"
 
 function Heading({ username, shortname, birthdate }) {
