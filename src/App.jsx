@@ -26,7 +26,8 @@ function App() {
       </Nav>
 
       <Routes>
-        <Route path={`/${links["mainlink"]}`} element={<Home/>} />
+        <Route index element={<Home/>} />
+        
         <Route path={`/${links["secondlink"]}`} element={<MyProjects/>} />
         <Route path={`/${links["thirdlink"]}`} element={<Chat/>} />
         
