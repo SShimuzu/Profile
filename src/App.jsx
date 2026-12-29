@@ -11,8 +11,8 @@ import { NotFound } from "./pages/404/NotFound.jsx"
 function App() {  
   const links = {
     "mainlink": "",
-    "secondlink": "MyProjects",
-    "thirdlink": "Chat"
+    "secondlink": "Projects",
+    "thirdlink": "Feedback"
   }
 
   return (
