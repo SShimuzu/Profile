@@ -1,11 +1,14 @@
 import { Link } from 'react-router'
 import { useState } from "react";
 import "./Nav.css"
+import navOpeningfile from "../../assets/sfx/navOpening.mp3"
+import navClosingfile from "../../assets/sfx/navClosing.mp3"
+import mouseOverfile from "../../assets/sfx/mouseOver.mp3"
 
 
-let navOpening = new Audio('Profile/sfx/navOpening.mp3')
-let navClosing = new Audio('Profile/sfx/navClosing.mp3')
-let mouseOver = new Audio('Profile/sfx/mouseOver.mp3')
+let navOpening = new Audio(navOpeningfile)
+let navClosing = new Audio(navClosingfile)
+let mouseOver = new Audio(mouseOverfile)
 
 function Nav({ firstlink, secondlink, thirdlink }) {
     const [isOpen, setIsOpen] = useState(false);
