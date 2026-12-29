@@ -3,9 +3,9 @@ import { useState } from "react";
 import "./Nav.css"
 
 
-let navOpening = new Audio('./Profile/sfx/navOpening.mp3')
-let navClosing = new Audio('./Profile/sfx/navClosing.mp3')
-let mouseOver = new Audio('./Profile/sfx/mouseOver.mp3')
+let navOpening = new Audio('Profile/sfx/navOpening.mp3')
+let navClosing = new Audio('Profile/sfx/navClosing.mp3')
+let mouseOver = new Audio('Profile/sfx/mouseOver.mp3')
 
 function Nav({ firstlink, secondlink, thirdlink }) {
     const [isOpen, setIsOpen] = useState(false);
