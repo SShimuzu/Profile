@@ -5,12 +5,17 @@ import "./Home.css"
 
 
 export function Home() {
-    
     return (
         <>  
-            {<Heading/> ? " ": ""}
-            <Heading username="SShimuzu" shortname="Sim!" birthdate={["March", 19, 2008]}/>
-            <WIP/>
+            <Heading 
+                username="SShimuzu" 
+                shortname="Sim!" 
+                birthdate={["March", 19, 2008]}
+            />
+
+            <div className="cover"> 
+                <WIP/>
+            </div>
         </>
     )
 }

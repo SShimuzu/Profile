@@ -1,11 +1,9 @@
-
 body {
+  margin-top: 0;
+  margin-inline: 0;
   background-color: #180000;
   color: white;
-  display: flexbox;
   justify-content: center;
-  padding-block: 20px;
-  padding-inline: 5%;
 
   font-family: "Archivo", sans-serif;
   font-optical-sizing: auto;
@@ -15,8 +13,13 @@ body {
     "wdth" 200;
 
   user-select: none;
+  
 }
 
 body::-webkit-scrollbar {
     display: none;
+}
+
+html {
+  scroll-behavior: smooth;
 }

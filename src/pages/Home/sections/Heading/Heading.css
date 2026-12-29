@@ -2,20 +2,21 @@
   justify-self: center;
   width: 100%;
   height: 600px;
-  position: absolute;
-  z-index: -1;
+  position: fixed;
+  z-index: -4;
   top: 0;
   left: 0;
   right: 0;
   display: flex;
   overflow: hidden;
   justify-content: center;
+  justify-items: center;
 }
 
 .banner video {
   width: 100%;
   object-fit: cover;
-  object-position: bottom;
+  object-position: center;
   -webkit-user-drag: none;
 
   -webkit-mask-image: linear-gradient(
@@ -35,16 +36,18 @@
 
 
 .heading {
+  position: fixed;
+  top: 0;
+  z-index: -3;
   display: flex;
   flex-wrap: wrap;
   border-radius: 50px;
-  position: relative;
   justify-self: center;
+  justify-content: start;
   align-items: center;
   
-  width: 95%;
-  height: auto;
-  margin-block: 200px;
+  width: 90%;
+  margin-block: 300px;
 }
 
 .profileFrame{
@@ -57,18 +60,11 @@
   min-width: 200px;
 }
 
-.profilePic .gblock {
-  position: absolute;
-  z-index: 1;
-  height: 600px;
-  width: 200%;
-  min-width: 200px;
-}
-
 .profilePic {
   position: relative;
-  width: 300px;
-  height: 300px;
+  min-width: 190px;
+  width: 20%;
+  height: 200px;
   overflow: visible;
 
   display: grid;
@@ -93,7 +89,7 @@
   "box-2 box-3 box-3";
 
   position: relative;
-  width: 25%;
+  width: 500px;
   height: auto;
   padding-left: 30px;
   text-shadow: 0 0 30px white;
@@ -101,18 +97,18 @@
 
 
 .info h1 {
-  width: 400px;
   grid-area: box-1;
   font-weight: 900;
   margin-bottom: 5px;
-  font-size: clamp(50px, 3.5vw, 20px);
+  font-size: clamp(50px, 3.5vw, 400px);
+  width: 400px;
 }
 
 .info p{
   
   font-weight: 900;
   padding-right: 40px;
-  font-size: clamp(10px, 1vw, 100px);
+  font-size: clamp(15px, 1.2vw, 100px);
   margin-top: 0;
 }
 
@@ -122,4 +118,14 @@
 
 .info .p2 {
   grid-area: box-3;
+}
+
+
+.gblock {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
 }

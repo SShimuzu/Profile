@@ -1,19 +1,28 @@
 import './Heading.css'
-import profilePic from "../../../../assets/pictures/profilePic.jpg"
-import profileFrame from "../../../../assets/frames/profileframe3.gif"
-import bannerFile from "../../../../assets/banners/banner1.mp4"
 
 function Heading({ username, shortname, birthdate }) {
+    // eslint-disable-next-line react-hooks/purity
+    const randomize = (amount) => Math.floor(Math.random() * amount) + 1;
+
+    const totalPictures = 1;
+    const totalFrames = 3;
+    const totalBanners = 1;
+
     return (
     <>
     <div className='banner'>
-       <video src={bannerFile} autoPlay loop muted playsInline disablePictureInPicture></video>
+        <video 
+            src={`/Profile/customizations/banners/banner${randomize(totalBanners)}.mp4`}  
+            autoPlay loop muted playsInline disablePictureInPicture></video>
     </div>
     <div className="heading">
         <div className='profilePic'>
-            <img src={profilePic} className='pic'/>
-            <img src={profileFrame} className='profileFrame'/>
-            <div className='gblock'/>
+            <img 
+                src={`/Profile/customizations/pictures/profilePic${randomize(totalPictures)}.jpg`} 
+                className='pic'/>
+            <img 
+                src={`/Profile/customizations/frames/profileframe${randomize(totalFrames)}.gif`} 
+                className='profileFrame'/>
         </div>
         <div className="info">
             <h1>Hello,<br />I'm {username}</h1>
@@ -23,6 +32,7 @@ function Heading({ username, shortname, birthdate }) {
             </p>
         </div>
     </div>
+    <div className="gblock"/>
     </>
     )
 }
